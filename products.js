@@ -2,7 +2,7 @@
 // Photos live in the img folder (see IMG below) next to these files.
 // To add or swap a photo: drop the file in /images, then add [filename, alt text] to that product's img list.
 // If a file is missing, the card shows the product name instead of a broken image.
-const STORE = "https://close3d.myshopify.com";
+const STORE = "https://close3d.myshopify.com/collections/all";
 const IMG = "img/"; // folder name for photos, change here if yours differs
 const V2 = "Version 2 · slightly smaller than Version 1";
 const VASE = "190 mm (19 cm) tall · PETG or PLA, your choice";
