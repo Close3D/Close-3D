@@ -4,20 +4,33 @@
 // If a file is missing, the card shows the product name instead of a broken image.
 const STORE = "https://close3d.myshopify.com";
 const IMG = "img/"; // folder name for photos, change here if yours differs
+const V2 = "Version 2 · slightly smaller than Version 1";
 const VASE = "190 mm (19 cm) tall · PETG or PLA, your choice";
 const PRODUCTS = [
  {name:"Armenian Cross Vase", series:"armenian", price:"$45", handle:"armenian-cross-vase-rocky-stone-pla", spec:VASE,
   blurb:"Khachkar-inspired lacework vase, modelled from scratch and printed one at a time.",
   img:[["khachkar-vase-front-corrected-watermark.png","Armenian Khachkar-inspired cross vase, front view"],
        ["tree-of-life-vase-front-watermarked.png","Tree of Life pattern vase, front view"]]},
- {name:"Lake Sevan Vase", series:"armenian", price:"$45", handle:"lake-sevan-vase-3d-printed-armenian-landmark", spec:VASE,
+ {name:"Lake Sevan Vase – Version 1", series:"armenian", price:"$45", handle:"lake-sevan-vase-3d-printed-armenian-landmark", spec:VASE,
   blurb:"A vase shaped by the highland geography of Lake Sevan, Armenia.",
   img:[["geography-vase-silver.png","Silver 3D printed geography vase"],
        ["lake-sevan-vase.png","Lake Sevan vase, 3D printed"]]},
- {name:"Tatev Monastery Vase", series:"armenian", price:"$50", handle:"tatev-monastery-vase-3d-printed-armenian-landmark", spec:VASE,
+ {name:"Tatev Monastery Vase – Version 1", series:"armenian", price:"$50", handle:"tatev-monastery-vase-3d-printed-armenian-landmark", spec:VASE,
   blurb:"Tatev Monastery and its gorge. A piece of Armenia for the shelf.",
-  img:[["tatev-1.png","Tatev Monastery 3D printed vase, front view"],
-       ["tatev-2.png","Tatev Monastery 3D printed vase, second angle"]]},
+  img:[["tatev-1.jpg","Tatev Monastery 3D printed vase, front view"],
+       ["tatev-2.jpg","Tatev Monastery 3D printed vase, second angle"]]},
+ {name:"Lake Sevan Vase – Version 2", series:"armenian", price:"$40", handle:"lake-sevan-vase-version-2", spec:V2,
+  blurb:"A monastery on the shore of Lake Sevan, in navy and sparkling teal. The back opens out across the water.",
+  img:[["LakeSevan_Front.jpg","Navy and teal 3D printed vase showing a monastery on a hill above Lake Sevan with a sailboat"],
+       ["LakeSevan_Rear.jpg","Rear of the Lake Sevan vase showing a rowing boat and mountains across the water"]]},
+ {name:"Mount Ararat Vase – Version 2", series:"armenian", price:"$40", handle:"mount-ararat-vase-version-2", spec:V2,
+  blurb:"Greater and Lesser Ararat over vineyards, with a khachkar in the foreground. Terracotta tones.",
+  img:[["MountArarat_Front.jpg","Terracotta 3D printed vase showing Mount Ararat, a khachkar cross-stone and vineyards"],
+       ["MountArarat_Back.jpg","Rear of the Mount Ararat vase showing rolling hills and a grapevine"]]},
+ {name:"Tatev Monastery Vase – Version 2", series:"armenian", price:"$40", handle:"tatev-monastery-vase-version-2", spec:V2,
+  blurb:"Tatev Monastery on its cliff above the gorge, in stone-grey with dark flecks.",
+  img:[["Tatev_Front.jpg","Stone-grey 3D printed vase showing Tatev Monastery on a cliff with mountains behind"],
+       ["Tatev_Rear.jpg","Rear of the Tatev vase showing mountains, clouds and trees"]]},
  {name:"Steam Clock Vase", series:"vancouver", price:"$45", handle:"steam-clock-vase-gastown-vancouver", spec:VASE,
   blurb:"Gastown's Steam Clock, printed as a vase. Vancouver without a word of text.",
   img:[["steam-clock-1.jpg","Steam Clock vase, 3D printed, on a wood table"],
